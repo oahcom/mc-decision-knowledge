@@ -1,0 +1,7 @@
+{
+  "architecture_red_lines": [
+    "All knowledge items and sources must validate cleanly against schemas/*.schema.json with zero schema bypasses.",
+    "Governance paths (.github/workflows/**, .ai/owners/**, .ai/BASELINE_PROMPT.md, schemas/**, scripts/validate_knowledge.py, scripts/audit_knowledge.py, and their tests) require explicit human admin merge.",
+    "Never weaken assertions or skip tests in scripts/test_validate_knowledge.py or scripts/test_audit_knowledge.py."
+  ]
+}
