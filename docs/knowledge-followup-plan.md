@@ -39,3 +39,5 @@
 - 重复失败率、重规划次数、tokens 与规划延迟。
 - 知识版本过期率、草稿占比、回放覆盖率。
 - OFF 与 ASSIST 的配对差异，而不是知识库条目数量。
+
+<!-- Release Train Multi-Repo Pilot Phase C Verification: 2026-12-29 -->
