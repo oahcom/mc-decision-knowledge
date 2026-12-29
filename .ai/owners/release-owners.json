@@ -1,0 +1,55 @@
+{
+  "schema_version": 3,
+  "repo": "oahcom/mc-decision-knowledge",
+  "chief_owner": "A",
+  "owners": {
+    "A": {
+      "role": "Chief Integration, Scripts & CI Owner",
+      "is_chief_owner": true,
+      "cross_cutting": false,
+      "path_prefixes": [
+        "scripts/",
+        ".github/",
+        ".ai/"
+      ],
+      "root_files": [
+        "README.md",
+        "HANDOFF_AMAIDESU.md",
+        "project.json",
+        ".gitignore"
+      ],
+      "prompt_path": ".ai/owners/a.md"
+    },
+    "B": {
+      "role": "Knowledge, Schema, Prompts & Sources Owner",
+      "is_chief_owner": false,
+      "cross_cutting": false,
+      "path_prefixes": [
+        "knowledge/",
+        "schemas/",
+        "prompts/",
+        "sources/",
+        "templates/",
+        "docs/",
+        "reports/"
+      ],
+      "root_files": [],
+      "prompt_path": ".ai/owners/b.md"
+    },
+    "K": {
+      "role": "Anti-Over-Engineering & Simplicity Owner",
+      "is_chief_owner": false,
+      "cross_cutting": true,
+      "blocks_on_style_nits": false,
+      "path_prefixes": [],
+      "root_files": [],
+      "trigger_extensions": [
+        ".py",
+        ".json",
+        ".yml",
+        ".yaml"
+      ],
+      "prompt_path": ".ai/owners/k.md"
+    }
+  }
+}
