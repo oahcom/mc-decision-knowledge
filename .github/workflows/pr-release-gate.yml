@@ -1,0 +1,19 @@
+name: PR Release Gate
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+
+permissions: {}
+
+jobs:
+  pr-release-gate:
+    permissions:
+      contents: read
+      pull-requests: read
+      id-token: write
+    uses: oahcom/aimba-release-train/.github/workflows/reusable-pr-release-gate.yml@a1aa82fb5a2bfe99197e7c2ff18befa1b00d903f
+    with:
+      release_mode: single_pr_squash
+    secrets:
+      signing_pubkey: ${{ secrets.SIGNING_PUBKEY }}
