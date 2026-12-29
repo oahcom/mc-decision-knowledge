@@ -12,7 +12,7 @@ jobs:
       contents: read
       pull-requests: read
       id-token: write
-    uses: oahcom/aimba-release-train/.github/workflows/reusable-owner-gate-oidc.yml@26609448b7672d2b5aea5a1a7647a4f5f374fc87
+    uses: oahcom/aimba-release-train/.github/workflows/reusable-owner-gate-oidc.yml@a1aa82fb5a2bfe99197e7c2ff18befa1b00d903f
     with:
       release_mode: single_pr_squash
     secrets:
